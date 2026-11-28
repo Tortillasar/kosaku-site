@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kōsaku · Privacy Policy / Política de privacidad</title>
+<meta name="description" content="What the Kōsaku Discord bot stores, why, for how long, and how to delete it.">
+<style>
+:root{--bg:#f7f7fb;--fg:#1d1d2b;--muted:#5d5d73;--card:#fff;--line:#e3e3ee;--accent:#5b5bd6;--accent-fg:#fff;--warn:#fff6e5;--warn-line:#f1d9a6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14141d;--fg:#ececf6;--muted:#a3a3bd;--card:#1d1d2a;--line:#33334a;--accent:#8c8cff;--accent-fg:#14141d;--warn:#2a2417;--warn-line:#5a4a22}}
+:root[data-theme="dark"]{--bg:#14141d;--fg:#ececf6;--muted:#a3a3bd;--card:#1d1d2a;--line:#33334a;--accent:#8c8cff;--accent-fg:#14141d;--warn:#2a2417;--warn-line:#5a4a22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 16px 72px}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}
+h1{font-size:1.9rem;margin:0}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-top:.5rem;border-top:1px solid var(--line)}
+p,li{color:var(--fg)} .muted{color:var(--muted);font-size:.92rem}
+.lang button{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 14px;border-radius:999px;font:inherit;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin:12px 0}
+.note{background:var(--warn);border:1px solid var(--warn-line);border-radius:10px;padding:10px 14px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin:10px 0 4px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;white-space:nowrap}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+[hidden]{display:none!important}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Kōsaku</h1>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en" aria-pressed="true">English</button>
+    <button type="button" data-l="es" aria-pressed="false">Español</button>
+  </div>
+</header>
+
+<!-- ═════════════════════════ ENGLISH ═════════════════════════ -->
+<section data-lang="en">
+<p class="muted">Privacy Policy · Last updated: November 28, 2026</p>
+<p>Kōsaku is a Discord bot that builds and runs servers. This page says what it stores, why, for how long, and how to get it deleted. We keep it short and specific on purpose.</p>
+
+<h2>1. Who is responsible</h2>
+<p>Kōsaku is operated by <strong>Kosaku Team</strong> (México). Questions, access or deletion requests: <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a>.</p>
+
+<h2>2. The short version</h2>
+<div class="card"><ul>
+<li>Kōsaku stores <strong>settings and counters</strong> for each server that uses it, and a few records that mention a member's Discord ID (tickets, moderation cases, coins, activity).</li>
+<li>It <strong>does not store the text of your messages</strong>. The only exception is the optional <em>message backup</em>, which a server's staff must switch on and confirm.</li>
+<li>It never stores passwords, e-mails, IP addresses, private messages or voice. It does not sell data, show ads, or build profiles.</li>
+<li>Server staff can delete everything Kōsaku holds about their server with <code>/data</code>, and any member can see and erase what is kept about them with <code>/mydata</code>. If Kōsaku is removed from a server, that server's data is deleted.</li>
+</ul></div>
+
+<h2>3. What is stored, module by module</h2>
+<div class="tablewrap"><table>
+<tr><th>Part of Kōsaku</th><th>What is stored</th></tr>
+<tr><td>Server builder</td><td>The answers given in the setup wizard, the generated plan, and the list of channels and roles it created (to undo them). The Discord ID of the person who ran it.</td></tr>
+<tr><td>Settings and modules</td><td>Language, plan, which modules are on, and each module's configuration (channels, roles, message texts chosen by the staff).</td></tr>
+<tr><td>Custom commands, info hubs, autoroles, welcome messages</td><td>The texts, images (as links), roles and channels the staff configure. The Discord ID of who created a custom command.</td></tr>
+<tr><td>Tickets</td><td>Ticket number, channel, the Discord ID of who opened it, the reason they wrote (up to 300 characters), who closed it and the resolution (up to 500 characters). When a ticket closes a text copy is posted in the staff's log channel on Discord; <strong>Kōsaku does not keep that copy</strong>.</td></tr>
+<tr><td>Security and moderation</td><td>Anti-raid and anti-spam settings. The <em>blacklist</em> and moderation <em>cases</em>: the Discord ID of the person, the moderator, the action, the reason and the date.</td></tr>
+<tr><td>Economy and games</td><td>Per server and member: coin balance, the time of the last daily/work claim, and shop purchases. Shop items the staff create.</td></tr>
+<tr><td>Activity ranking</td><td>Per server and member: XP, weekly XP, a <strong>count</strong> of messages and the time of the last XP. Never the messages themselves.</td></tr>
+<tr><td>Backups</td><td><strong>Always:</strong> names, order, colours, permissions and settings of roles, categories and channels, and who made the backup. <strong>Optional, if staff turn it on and the plan allows:</strong> custom emojis and stickers (the images), and the <strong>messages</strong> of chosen channels (author's Discord ID and display name, text, time, attachment names, embed titles) and attached files.</td></tr>
+<tr><td>Logs</td><td>A technical log with server and user IDs for a few events (a consent given, data deleted, errors). It rotates and never exceeds about 2&nbsp;MB.</td></tr>
+</table></div>
+
+<h2>4. What Kōsaku reads but does not store</h2>
+<ul>
+<li><strong>Message text</strong>, only to notice a custom-command call (<code>k-name</code> or a mention of the bot), to detect spam (a few seconds of recent messages are held <em>in memory</em>, then discarded), and to give XP. It also reads message counts for levels.</li>
+<li><strong>Members joining and leaving</strong> and their account's creation date, to send welcome messages and for anti-raid and new-account checks.</li>
+<li>These are the reasons for Discord's privileged <em>Message Content</em> and <em>Server Members</em> permissions. Kōsaku works without them, with fewer features.</li>
+</ul>
+
+<h2>5. Why we use it</h2>
+<p>To provide the features the server's staff asked for (our legitimate interest and the service they requested). The optional message backup depends on the server's staff confirming it; <strong>they are responsible for informing their members</strong> and for following the rules that apply to their community and country.</p>
+
+<h2>6. Who can see it</h2>
+<ul>
+<li>The server's staff (people with <em>Manage Server</em>) through the bot's panels. Members only see their own balance, rank and the results of commands they run.</li>
+<li>The operator of Kōsaku, for support and to keep the service running.</li>
+<li>Our providers: <strong>Discord</strong> (where the bot runs and where messages live) and our hosting provider, <strong>Cybrancee</strong>, where the database and files are stored. We do not share data with anyone else and do not sell it.</li>
+</ul>
+
+<h2>7. How long we keep it</h2>
+<ul>
+<li>Until the server's staff delete it (<code>/data</code>, deleting a backup, or removing a module's records), or until Kōsaku is removed from the server: then <strong>everything about that server is deleted</strong>. The only thing kept is the server's chosen plan, so a paid plan is not lost if the bot is added again.</li>
+<li>Backups are kept until the staff delete them or the plan's limit replaces an automatic one.</li>
+<li>Logs rotate by size.</li>
+</ul>
+
+<h2>8. Your rights</h2>
+<p><strong>You can do it yourself:</strong> the command <code>/mydata</code> works in any server and in a private chat with the bot. It shows what Kōsaku keeps about you across all servers and lets you erase it: coin balances, inventory, activity counters, your messages inside backups, and your ID from tickets, commands and plans you created. Moderation cases and blacklist entries belong to each server's staff and are not erased from there.</p>
+<p>For anything else (to see, correct or delete data, or if you think a record is a mistake) write to <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a> with your Discord ID and the server. We answer within 30 days. Where the law of your country (for example Mexico's rights of <em>access, rectification, cancellation and opposition</em>, ARCO, or Europe's GDPR) gives you more rights, we respect them.</p>
+
+<h2>9. Children</h2>
+<p>Discord requires users to be at least 13 (or the minimum age in their country). Kōsaku is not aimed at children and we do not knowingly collect data from anyone under that age. Kōsaku never creates adult content.</p>
+
+<h2>10. Security</h2>
+<p>Data is stored on our hosting provider's servers and only the operator can access it. We keep the minimum needed. The database and backup files are <strong>not separately encrypted</strong> by Kōsaku. No system is perfectly secure; if a breach affects you, we will tell the affected servers' staff without delay.</p>
+
+<h2>11. International transfers</h2>
+<p>Discord and our hosting provider may process data outside your country, including in the United States. By using Discord and Kōsaku you accept that.</p>
+
+<h2>12. Changes</h2>
+<p>If this policy changes in a way that matters (for example, when payments or AI features are added) we will update the date above and announce it to server staff before it takes effect.</p>
+
+<div class="note"><strong>Contact:</strong> <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a></div>
+</section>
+
+<!-- ═════════════════════════ ESPAÑOL ═════════════════════════ -->
+<section data-lang="es" hidden>
+<p class="muted">Política de privacidad · Última actualización: 28 de noviembre de 2026</p>
+<p>Kōsaku es un bot de Discord que construye y gestiona servidores. Esta página explica qué guarda, para qué, durante cuánto tiempo y cómo borrarlo. La hemos hecho corta y concreta a propósito.</p>
+
+<h2>1. Quién es responsable</h2>
+<p>Kōsaku lo opera <strong>Kosaku Team</strong> (México). Dudas, solicitudes de acceso o de borrado: <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a>.</p>
+
+<h2>2. La versión corta</h2>
+<div class="card"><ul>
+<li>Kōsaku guarda <strong>ajustes y contadores</strong> de cada servidor que lo usa, y unos pocos registros que mencionan el ID de Discord de un miembro (tickets, casos de moderación, monedas, actividad).</li>
+<li><strong>No guarda el texto de tus mensajes.</strong> La única excepción es el <em>respaldo de mensajes</em> opcional, que el staff de un servidor debe activar y confirmar.</li>
+<li>Nunca guarda contraseñas, correos, direcciones IP, mensajes privados ni voz. No vende datos, no muestra anuncios y no crea perfiles.</li>
+<li>El staff puede borrar todo lo que Kōsaku guarda de su servidor con <code>/datos</code>, y cualquier miembro puede ver y borrar lo que se guarda sobre él con <code>/misdatos</code>. Si Kōsaku sale de un servidor, los datos de ese servidor se borran.</li>
+</ul></div>
+
+<h2>3. Qué se guarda, módulo por módulo</h2>
+<div class="tablewrap"><table>
+<tr><th>Parte de Kōsaku</th><th>Qué se guarda</th></tr>
+<tr><td>Constructor de servidores</td><td>Las respuestas del asistente, el plan generado y la lista de canales y roles que creó (para poder deshacerlo). El ID de Discord de quien lo ejecutó.</td></tr>
+<tr><td>Ajustes y módulos</td><td>Idioma, plan, qué módulos están activos y la configuración de cada uno (canales, roles, textos elegidos por el staff).</td></tr>
+<tr><td>Comandos personalizados, hubs, autoroles, bienvenidas</td><td>Los textos, imágenes (como enlaces), roles y canales que configura el staff. El ID de Discord de quien creó un comando personalizado.</td></tr>
+<tr><td>Tickets</td><td>Número de ticket, canal, el ID de Discord de quien lo abrió, el motivo que escribió (hasta 300 caracteres), quién lo cerró y la resolución (hasta 500). Al cerrar, una copia en texto se publica en el canal de registro del staff en Discord; <strong>Kōsaku no conserva esa copia</strong>.</td></tr>
+<tr><td>Seguridad y moderación</td><td>Ajustes de antiraid y antispam. La <em>lista negra</em> y los <em>casos</em> de moderación: el ID de Discord de la persona, el moderador, la acción, el motivo y la fecha.</td></tr>
+<tr><td>Economía y juegos</td><td>Por servidor y miembro: saldo de monedas, la hora del último diario/trabajo y las compras de la tienda. Los objetos de tienda que crea el staff.</td></tr>
+<tr><td>Ranking de actividad</td><td>Por servidor y miembro: XP, XP semanal, un <strong>contador</strong> de mensajes y la hora de la última XP. Nunca los mensajes.</td></tr>
+<tr><td>Respaldos</td><td><strong>Siempre:</strong> nombres, orden, colores, permisos y ajustes de roles, categorías y canales, y quién hizo el respaldo. <strong>Opcional, si el staff lo activa y el plan lo permite:</strong> emojis y stickers personalizados (las imágenes), y los <strong>mensajes</strong> de los canales elegidos (ID y nombre del autor, texto, hora, nombres de adjuntos, títulos de embeds) y los archivos adjuntos.</td></tr>
+<tr><td>Registros técnicos</td><td>Un registro con IDs de servidor y usuario para algunos eventos (un consentimiento, un borrado, errores). Rota y nunca supera unos 2&nbsp;MB.</td></tr>
+</table></div>
+
+<h2>4. Qué lee Kōsaku pero no guarda</h2>
+<ul>
+<li><strong>El texto de los mensajes</strong>, solo para notar la llamada a un comando personalizado (<code>k-nombre</code> o una mención al bot), detectar spam (se mantienen unos segundos de mensajes recientes <em>en memoria</em> y se descartan) y dar XP. También cuenta mensajes para los niveles.</li>
+<li><strong>Quién entra y quién sale</strong> del servidor y la fecha de creación de su cuenta, para las bienvenidas y las comprobaciones de antiraid y cuentas nuevas.</li>
+<li>Esos son los motivos de los permisos privilegiados de Discord <em>Message Content</em> y <em>Server Members</em>. Kōsaku funciona sin ellos, con menos funciones.</li>
+</ul>
+
+<h2>5. Para qué lo usamos</h2>
+<p>Para ofrecer las funciones que pidió el staff del servidor (nuestro interés legítimo y el servicio solicitado). El respaldo de mensajes opcional depende de que el staff lo confirme; <strong>son responsables de informar a sus miembros</strong> y de cumplir las normas que apliquen a su comunidad y su país.</p>
+
+<h2>6. Quién puede verlo</h2>
+<ul>
+<li>El staff del servidor (quien tiene <em>Gestionar servidor</em>) a través de los paneles del bot. Los miembros solo ven su propio saldo, su nivel y el resultado de los comandos que ejecutan.</li>
+<li>El operador de Kōsaku, para dar soporte y mantener el servicio.</li>
+<li>Nuestros proveedores: <strong>Discord</strong> (donde corre el bot y viven los mensajes) y nuestro proveedor de alojamiento, <strong>Cybrancee</strong>, donde se guardan la base de datos y los archivos. No compartimos datos con nadie más ni los vendemos.</li>
+</ul>
+
+<h2>7. Cuánto tiempo se guardan</h2>
+<ul>
+<li>Hasta que el staff los borre (<code>/datos</code>, borrar un respaldo o quitar registros de un módulo), o hasta que Kōsaku salga del servidor: entonces <strong>se borra todo lo de ese servidor</strong>. Solo se conserva el plan elegido, para no perder un plan de pago si el bot se vuelve a añadir.</li>
+<li>Los respaldos se guardan hasta que el staff los borre o el límite del plan sustituya a uno automático.</li>
+<li>Los registros técnicos rotan por tamaño.</li>
+</ul>
+
+<h2>8. Tus derechos</h2>
+<p><strong>Puedes hacerlo tú mismo/a:</strong> el comando <code>/misdatos</code> funciona en cualquier servidor y en un chat privado con el bot. Muestra lo que Kōsaku guarda sobre ti en todos los servidores y te deja borrarlo: saldo de monedas, inventario, contadores de actividad, tus mensajes dentro de respaldos, y tu ID en los tickets, comandos y planes que creaste. Los casos de moderación y las entradas de la lista negra pertenecen al staff de cada servidor y no se borran desde ahí.</p>
+<p>Para cualquier otra cosa (ver, corregir o borrar datos, o si crees que un registro es un error) escribe a <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a> con tu ID de Discord y el servidor. Respondemos en 30 días. Si la ley de tu país te da más derechos (por ejemplo los derechos de <em>acceso, rectificación, cancelación y oposición</em>, ARCO, en México, o el RGPD en Europa), los respetamos.</p>
+
+<h2>9. Menores</h2>
+<p>Discord exige tener al menos 13 años (o la edad mínima de tu país). Kōsaku no está dirigido a menores y no recopilamos a sabiendas datos de nadie por debajo de esa edad. Kōsaku nunca crea contenido para adultos.</p>
+
+<h2>10. Seguridad</h2>
+<p>Los datos se guardan en los servidores de nuestro proveedor de alojamiento y solo el operador puede acceder a ellos. Guardamos lo mínimo necesario. La base de datos y los archivos de respaldo <strong>no están cifrados por separado</strong> por Kōsaku. Ningún sistema es perfectamente seguro; si una brecha te afecta, avisaremos sin demora al staff de los servidores afectados.</p>
+
+<h2>11. Transferencias internacionales</h2>
+<p>Discord y nuestro proveedor de alojamiento pueden tratar datos fuera de tu país, incluidos los Estados Unidos. Al usar Discord y Kōsaku aceptas eso.</p>
+
+<h2>12. Cambios</h2>
+<p>Si esta política cambia de forma relevante (por ejemplo, al añadir pagos o funciones de IA) actualizaremos la fecha de arriba y lo avisaremos al staff de los servidores antes de que entre en vigor.</p>
+
+<div class="note"><strong>Contacto:</strong> <a href="mailto:p62287445@gmail.com">p62287445@gmail.com</a></div>
+</section>
+</main>
+<script>
+(function () {
+  var buttons = document.querySelectorAll(".lang button"), sections = document.querySelectorAll("section[data-lang]");
+  function show(l) {
+    sections.forEach(function (s) { s.hidden = s.dataset.lang !== l; });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.l === l)); });
+    document.documentElement.lang = l;
+    try { localStorage.setItem("kosaku-lang", l); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.l); }); });
+  var start = "";
+  try { start = localStorage.getItem("kosaku-lang") || ""; } catch (e) {}
+  if (!start) start = (navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+  show(start);
+})();
+</script>
+</body>
+</html>
