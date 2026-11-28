@@ -4,30 +4,67 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kōsaku · Discord server builder</title>
-<meta name="description" content="Kōsaku builds and runs Discord servers: a guided setup, safety, backups, tickets, economy and more.">
+<meta name="description" content="Kōsaku builds and runs Discord servers: a guided setup, safety, backups, tickets, economy and more. Meet Saku, the builder.">
+<link rel="icon" type="image/png" href="saku/favicon.png">
+<link rel="apple-touch-icon" href="saku/apple-touch-icon.png">
+<meta property="og:title" content="Kōsaku · Discord server builder">
+<meta property="og:description" content="Build and run your Discord server with Saku. / Construye y gestiona tu servidor de Discord con Saku.">
+<meta property="og:image" content="https://tortillasar.github.io/kosaku-site/saku/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4338c8">
 <style>
 :root{--bg:#f7f7fb;--fg:#1d1d2b;--muted:#5d5d73;--card:#fff;--line:#e3e3ee;--accent:#5b5bd6;--accent-fg:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#14141d;--fg:#ececf6;--muted:#a3a3bd;--card:#1d1d2a;--line:#33334a;--accent:#8c8cff;--accent-fg:#14141d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:640px;margin:0 auto;padding:64px 16px}
-h1{font-size:2.2rem;margin:0 0 8px}
-p{color:var(--muted);margin:0 0 20px}
-ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+main{max-width:720px;margin:0 auto;padding:40px 16px 72px}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-bottom:28px}
+.hero img{width:200px;height:auto;flex:none;margin:0 auto}
+.hero div{flex:1;min-width:260px}
+h1{font-size:2.4rem;margin:0 0 8px;line-height:1.1}
+.lead{color:var(--muted);margin:0 0 10px}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-fg);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:600;margin-bottom:10px}
+h2{font-size:1.15rem;margin:2rem 0 .6rem}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:0;margin:0;list-style:none}
+.feat li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.feat b{display:block}
+.feat span{color:var(--muted);font-size:.92rem}
+ul.links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--fg);text-decoration:none}
 a.card:hover{border-color:var(--accent)}
 a.card small{display:block;color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
 <main>
-  <h1>Kōsaku</h1>
-  <p>A Discord bot that builds and runs servers: guided setup, safety, backups, tickets, economy and more.<br>
-     Un bot de Discord que construye y gestiona servidores.</p>
-  <ul>
+  <div class="hero">
+    <img src="saku/happy.png" alt="Saku, an axolotl wearing a hard hat" width="200" height="178">
+    <div>
+      <span class="tag">Discord bot · bot de Discord</span>
+      <h1>Kōsaku</h1>
+      <p class="lead">Meet <b>Saku</b>, the axolotl who builds and runs your Discord server: guided setup, safety, backups, tickets, economy and more.</p>
+      <p class="lead">Conoce a <b>Saku</b>, el ajolote que construye y gestiona tu servidor de Discord.</p>
+    </div>
+  </div>
+
+  <h2>What Saku does · Lo que hace Saku</h2>
+  <ul class="feat">
+    <li><b>🏗️ Build</b><span>A guided setup that creates your channels and roles, and can undo them. · Montaje guiado, con deshacer.</span></li>
+    <li><b>🛡️ Safety</b><span>Anti-raid, anti-spam, blacklist and moderation cases. · Antiraid, antispam y casos.</span></li>
+    <li><b>📦 Backups</b><span>Snapshots of your server, with emojis, stickers and messages on paid plans. · Respaldos con extras en planes de pago.</span></li>
+    <li><b>🎫 Community</b><span>Tickets, welcome messages, autoroles, info hubs, custom commands. · Tickets, bienvenidas, autoroles y más.</span></li>
+    <li><b>🪙 Fun</b><span>Economy, shop, minigames and activity levels. · Economía, tienda, juegos y niveles.</span></li>
+    <li><b>💎 Plans</b><span>Free, Plus and Pro, per server. · Planes Free, Plus y Pro, por servidor.</span></li>
+  </ul>
+
+  <h2>Legal</h2>
+  <ul class="links">
     <li><a class="card" href="privacy.html">Privacy Policy / Política de privacidad<small>What Kōsaku stores, why, and how to delete it · Qué guarda, para qué y cómo borrarlo</small></a></li>
     <li><a class="card" href="terms.html">Terms of Service / Términos del servicio<small>Rules, plans and payments · Reglas, planes y pagos</small></a></li>
   </ul>
+
+  <footer>Kōsaku Team · México · <a href="mailto:p62287445@gmail.com" style="color:var(--accent)">p62287445@gmail.com</a></footer>
 </main>
 </body>
 </html>
