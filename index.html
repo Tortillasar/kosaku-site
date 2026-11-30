@@ -32,6 +32,11 @@ h2{font-size:1.15rem;margin:2rem 0 .6rem}
 ul.links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--fg);text-decoration:none}
 a.card:hover{border-color:var(--accent)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+a.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);border-radius:12px;padding:11px 20px;font-weight:700;text-decoration:none}
+a.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line);font-weight:600}
+a.btn:hover{filter:brightness(1.08)}
+.small{color:var(--muted);font-size:.88rem;margin:4px 0 0}
 a.card small{display:block;color:var(--muted)}
 footer{margin-top:40px;color:var(--muted);font-size:.9rem}
 </style>
@@ -41,21 +46,27 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
   <div class="hero">
     <img src="saku/happy.png" alt="Saku, an axolotl wearing a hard hat" width="200" height="178">
     <div>
-      <span class="tag">Discord bot · bot de Discord</span>
+      <span class="tag">Open beta · Beta abierta</span>
       <h1>Kōsaku</h1>
       <p class="lead">Meet <b>Saku</b>, the axolotl who builds and runs your Discord server: guided setup, safety, backups, tickets, economy and more.</p>
       <p class="lead">Conoce a <b>Saku</b>, la ajolota que construye y gestiona tu servidor de Discord.</p>
+      <div class="cta">
+        <a class="btn" href="https://discord.com/oauth2/authorize?client_id=1575445326326800485&permissions=8&integration_type=0&scope=bot+applications.commands">Add to Discord · Añadir a Discord</a>
+        <a class="btn alt" href="https://discord.com/oauth2/authorize?client_id=1575445326326800485&permissions=10223498947831&integration_type=0&scope=bot+applications.commands">Without Administrator · Sin Administrador</a>
+      </div>
+      <p class="small">The first link gives Saku Administrator so she can enable Community and manage roles without permission errors. The second asks only for the permissions she uses; Community must then be turned on by hand. · El primero da a Saku Administrador para activar Comunidad y gestionar roles sin errores de permisos. El segundo pide solo los permisos que usa; Comunidad habrá que activarla a mano.</p>
     </div>
   </div>
 
   <h2>What Saku does · Lo que hace Saku</h2>
   <ul class="feat">
-    <li><b>🏗️ Build</b><span>A guided setup that creates your channels and roles, and can undo them. · Montaje guiado, con deshacer.</span></li>
+    <li><b>💜 Chat with Saku</b><span>Tell her about your server and she designs it from scratch, then edits it with you later. · Cuéntale tu servidor y lo diseña desde cero; luego lo editas con ella.</span></li>
+    <li><b>🏗️ Build</b><span>Templates or a custom design: channels, roles, texts, spins, shop, buttons. With undo and retry. · Plantillas o diseño a medida, con deshacer y reintentar.</span></li>
     <li><b>🛡️ Safety</b><span>Anti-raid, anti-spam, blacklist and moderation cases. · Antiraid, antispam y casos.</span></li>
     <li><b>📦 Backups</b><span>Snapshots of your server, with emojis, stickers and messages on paid plans. · Respaldos con extras en planes de pago.</span></li>
     <li><b>🎫 Community</b><span>Tickets, welcome messages, autoroles, info hubs, custom commands. · Tickets, bienvenidas, autoroles y más.</span></li>
-    <li><b>🪙 Fun</b><span>Economy, shop, minigames and activity levels. · Economía, tienda, juegos y niveles.</span></li>
-    <li><b>💎 Plans</b><span>Free, Plus and Pro, per server. · Planes Free, Plus y Pro, por servidor.</span></li>
+    <li><b>🎰 Spins &amp; shop</b><span>Wheels for races and powers, a shop, counters, forms and activity levels. · Ruedas, tienda, contadores, formularios y niveles.</span></li>
+    <li><b>💎 Plans</b><span>Free, Plus and Pro, per server. Paid plans are not on sale yet during the beta. · Planes por servidor; los de pago aún no están a la venta durante la beta.</span></li>
   </ul>
 
   <h2>Legal</h2>
